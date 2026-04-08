@@ -1,0 +1,83 @@
+*{
+    margin:0px;
+    padding:0px;
+    color:white;
+}
+body{
+    background-color: antiquewhite;
+    text-align: center;
+}
+.card{
+    background-color: rgb(213, 113, 163);
+    height:40vh;
+    width:15vw;
+    margin-left:700px;
+    margin-top:200px;
+    padding:30px 50px 100px 50px;
+    text-align: center;
+    border-radius: 5%;
+}
+.searchBar{
+    height:5vh;
+    width:15vw;
+    margin-top: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.searchText{
+    background-color: white;
+    color:black;
+    border:none;
+    outline:0px; /*for search me input krte time outline na aye*/
+    border-radius: 25px;
+    text-align: center;
+    height: 4.5vh;
+    width:12vw;
+}
+.searchIcon{
+    height:4.5vh;
+    width:2vw;
+    border:none;
+    background-color: white;
+    border-radius: 25px;
+    
+}
+.weather{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    align-content: space-between;
+    margin-top: 10px;
+
+}
+.weatherIcon{
+    height:8vh;
+    width:8vw;
+    border-radius: 40px;
+    margin-top: 20px;
+}
+
+.temp{
+    font-size:55px;
+    margin-top: 10px;
+}
+.city{
+    font-size: 30px;
+    margin-top: 10px;
+}
+.details{
+    font-size:20px;
+    margin-top: 70px;
+    display:flex;
+    align-items: center;
+}
+.img{
+    height:5vh;
+    width:2vw;
+}
+
+.col{
+    margin-left:19px;
+}
